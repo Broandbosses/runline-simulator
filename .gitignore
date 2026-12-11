@@ -1,0 +1,53 @@
+# Environment & secrets (never commit real keys or .env files)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw downloaded datasets, caches, and large/temporary artifacts
+data/raw/
+data/cache/
+data/runs/
+data/tmp/
+data/personas/*.jsonl
+*.parquet
+*.arrow
+*.feather
+*.h5
+*.hdf5
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

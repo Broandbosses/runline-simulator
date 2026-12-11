@@ -1,0 +1,60 @@
+{
+  "source": "curated_seed:census_bls_nemotron_usa_v1",
+  "notes": "Fallback U.S. Census / BLS STEM workforce and Nemotron-Personas-USA inspired demographic & career distributions plus non-US regional segments for Runline geographic access evaluation.",
+  "region_weights": {
+    "US-Northeast": 0.19,
+    "US-Midwest": 0.16,
+    "US-South": 0.24,
+    "US-West": 0.23,
+    "EU-EEA-Blocked": 0.08,
+    "UK-CH-Blocked": 0.05,
+    "Other-NonUS-International": 0.05
+  },
+  "career_stage_weights": {
+    "undergrad": 0.06,
+    "phd_student": 0.15,
+    "postdoc": 0.09,
+    "lab_tech_manager": 0.14,
+    "staff_scientist": 0.12,
+    "pi_faculty": 0.07,
+    "core_facility_lead": 0.05,
+    "industry_biotech_researcher": 0.20,
+    "statistician_data_analyst": 0.12
+  },
+  "age_ranges_by_career_stage": {
+    "undergrad": [19, 23],
+    "phd_student": [22, 31],
+    "postdoc": [27, 36],
+    "lab_tech_manager": [23, 52],
+    "staff_scientist": [30, 56],
+    "pi_faculty": [34, 66],
+    "core_facility_lead": [31, 59],
+    "industry_biotech_researcher": [25, 58],
+    "statistician_data_analyst": [24, 60]
+  },
+  "education_weights_by_career_stage": {
+    "undergrad": {"High School / In Progress BS": 0.88, "Associates": 0.12},
+    "phd_student": {"BS/BA": 0.58, "MS/MA": 0.42},
+    "postdoc": {"PhD": 0.94, "MD/PhD": 0.06},
+    "lab_tech_manager": {"Associates": 0.08, "BS/BA": 0.54, "MS/MA": 0.31, "PhD": 0.07},
+    "staff_scientist": {"MS/MA": 0.24, "PhD": 0.72, "MD/PhD": 0.04},
+    "pi_faculty": {"PhD": 0.86, "MD/PhD": 0.14},
+    "core_facility_lead": {"MS/MA": 0.28, "PhD": 0.72},
+    "industry_biotech_researcher": {"BS/BA": 0.22, "MS/MA": 0.34, "PhD": 0.44},
+    "statistician_data_analyst": {"BS/BA": 0.18, "MS/MA": 0.48, "PhD": 0.34}
+  },
+  "non_work_contexts": [
+    "commutes by train and reviews protocol PDFs on a tablet",
+    "parents two young kids and finishes notebook entries late at night after bedtime",
+    "plays rec-league soccer and guards weekend free time fiercely",
+    "freelances scientific illustration on weekends and cares deeply about clean figure exports",
+    "manages tight stipend budgeting and cancels unused SaaS subscriptions monthly",
+    "volunteers at a community biohacking/science outreach space",
+    "deals with spotty basement/cold-room Wi-Fi in an older research building",
+    "runs marathons and tracks personal habits with quantitative spreadsheets",
+    "switches between lab workstation and a personal MacBook at coffee shops",
+    "cares for an aging parent and values fast, low-friction asynchronous tools",
+    "plays tabletop RPGs and loves structured logs, checklists, and deterministic rules",
+    "cooks sourdough and approaches bench recipes with exact timing obsession"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source": "curated_seed:ocean_and_scientific_community_priors_v1",
+  "notes": "PII-free personality/behavioral priors and tool grievances distilled from public discussions on r/labrats, r/biotech, r/microbiology, r/GradSchool, r/PhD, r/AskAcademia, r/statistics, r/rstats, r/bioinformatics, and protocols.io.",
+  "ocean_priors_by_career_stage": {
+    "undergrad": {"O": [0.72, 0.14], "C": [0.64, 0.16], "E": [0.54, 0.18], "A": [0.62, 0.15], "N": [0.52, 0.17]},
+    "phd_student": {"O": [0.76, 0.13], "C": [0.70, 0.14], "E": [0.44, 0.18], "A": [0.58, 0.15], "N": [0.58, 0.18]},
+    "postdoc": {"O": [0.74, 0.13], "C": [0.74, 0.13], "E": [0.46, 0.17], "A": [0.57, 0.15], "N": [0.53, 0.17]},
+    "lab_tech_manager": {"O": [0.60, 0.15], "C": [0.82, 0.10], "E": [0.50, 0.16], "A": [0.64, 0.14], "N": [0.44, 0.16]},
+    "staff_scientist": {"O": [0.70, 0.13], "C": [0.78, 0.11], "E": [0.45, 0.16], "A": [0.60, 0.14], "N": [0.42, 0.15]},
+    "pi_faculty": {"O": [0.75, 0.13], "C": [0.76, 0.12], "E": [0.56, 0.17], "A": [0.54, 0.16], "N": [0.45, 0.16]},
+    "core_facility_lead": {"O": [0.68, 0.14], "C": [0.84, 0.09], "E": [0.52, 0.15], "A": [0.63, 0.13], "N": [0.39, 0.14]},
+    "industry_biotech_researcher": {"O": [0.66, 0.14], "C": [0.80, 0.11], "E": [0.51, 0.16], "A": [0.59, 0.14], "N": [0.43, 0.15]},
+    "statistician_data_analyst": {"O": [0.76, 0.12], "C": [0.83, 0.10], "E": [0.46, 0.16], "A": [0.58, 0.14], "N": [0.44, 0.15]}
+  },
+  "current_tool_stacks": [
+    {"eln": "None (Paper binder + sticky notes)", "stats": "Excel / Google Sheets", "refs": "None (manual / PDF folders)", "competitor_segment": "no_specialized_software", "weight": 0.15},
+    {"eln": "None (Microsoft Word + shared folders)", "stats": "Microsoft Excel", "refs": "Word built-in / manual", "competitor_segment": "office_suite_only", "weight": 0.12},
+    {"eln": "None (Google Docs + Google Drive)", "stats": "Google Sheets / calculator", "refs": "Google Docs / bookmarks", "competitor_segment": "google_workspace_only", "weight": 0.09},
+    {"eln": "Paper notebook + Word/Google Docs", "stats": "GraphPad Prism", "refs": "Zotero", "competitor_segment": "prism_hybrid", "weight": 0.12},
+    {"eln": "Benchling", "stats": "GraphPad Prism", "refs": "Zotero", "competitor_segment": "dedicated_eln_competitor", "weight": 0.06},
+    {"eln": "LabArchives", "stats": "GraphPad Prism / Excel", "refs": "Zotero / EndNote", "competitor_segment": "academic_eln_competitor", "weight": 0.06},
+    {"eln": "SciNote", "stats": "GraphPad Prism / R", "refs": "Zotero", "competitor_segment": "project_eln_competitor", "weight": 0.03},
+    {"eln": "RSpace", "stats": "R / GraphPad Prism", "refs": "Zotero / Dataverse", "competitor_segment": "fair_eln_competitor", "weight": 0.02},
+    {"eln": "eLabFTW (self-hosted)", "stats": "JASP / jamovi / R", "refs": "Zotero", "competitor_segment": "open_source_eln_competitor", "weight": 0.03},
+    {"eln": "Revvity Signals Notebook", "stats": "JMP / GraphPad Prism", "refs": "EndNote", "competitor_segment": "pharma_signals_competitor", "weight": 0.02},
+    {"eln": "protocols.io + Word/Drive", "stats": "GraphPad Prism", "refs": "Paperpile / Zotero", "competitor_segment": "protocols_io_hybrid", "weight": 0.04},
+    {"eln": "OneNote / Notion / Obsidian", "stats": "Python / Jupyter / RStudio", "refs": "Zotero", "competitor_segment": "general_notes_code", "weight": 0.06},
+    {"eln": "OneNote / Docs + AI Lit Copilot", "stats": "Excel / R / Prism", "refs": "Elicit / SciSpace / Consensus + Zotero", "competitor_segment": "ai_literature_stack", "weight": 0.05},
+    {"eln": "Excel + shared network drive folders", "stats": "Excel / R / JASP", "refs": "EndNote / Zotero", "competitor_segment": "office_plus_r", "weight": 0.07},
+    {"eln": "None (Quarto / R Markdown / Word)", "stats": "RStudio / SAS / SPSS", "refs": "Zotero / BibTeX", "competitor_segment": "statistical_workbench", "weight": 0.06},
+    {"eln": "Custom LIMS + SOP binders", "stats": "JMP / OriginPro / SPSS", "refs": "EndNote", "competitor_segment": "enterprise_lims", "weight": 0.02}
+  ],
+  "community_gripe_tags": [
+    {"tag": "benchling_seat_creep_and_lock_in", "source": "r/biotech, r/labrats", "weight": 0.16},
+    {"tag": "graphpad_prism_license_cost", "source": "r/labrats, r/GradSchool", "weight": 0.15},
+    {"tag": "scattered_excel_and_usb_data", "source": "r/labrats, r/microbiology", "weight": 0.14},
+    {"tag": "no_mobile_tablet_at_hood_or_coldroom", "source": "r/labrats, protocols.io", "weight": 0.12},
+    {"tag": "pi_demands_docx_or_pdf_reports", "source": "r/PhD, r/AskAcademia", "weight": 0.13},
+    {"tag": "ai_ip_leak_and_false_positive_blocks", "source": "r/biotech, r/bioinformatics", "weight": 0.11},
+    {"tag": "tool_fatigue_another_subscription", "source": "r/GradSchool, r/statistics", "weight": 0.11},
+    {"tag": "reproducibility_and_audit_trail_gaps", "source": "r/rstats, open-science", "weight": 0.08}
+  ],
+  "voice_tones": [
+    "pragmatic_skeptic",
+    "methodical_auditor",
+    "overworked_grad_researcher",
+    "open_science_advocate",
+    "cost_conscious_builder",
+    "compliance_bound_operator"
+  ]
+}

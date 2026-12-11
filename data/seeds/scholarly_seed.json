@@ -1,0 +1,176 @@
+{
+  "source": "curated_seed:openalex_life_science_activity_v1",
+  "notes": "Fallback scholarly discipline, institution-type, and workflow prevalence derived from OpenAlex life-science/biostatistics topic distributions.",
+  "discipline_weights": {
+    "molecular_cell_biology": 0.20,
+    "biochemistry_enzymology": 0.15,
+    "microbiology_virology": 0.14,
+    "immunology_assays": 0.10,
+    "bioinformatics_genomics": 0.13,
+    "biostatistics_data_analysis": 0.16,
+    "translational_clinical_research": 0.07,
+    "synthetic_biology_bioprocessing": 0.05
+  },
+  "institution_weights_by_career_stage": {
+    "undergrad": {
+      "R1_university": 0.40,
+      "R2_regional_university": 0.20,
+      "teaching_college": 0.28,
+      "medical_center": 0.05,
+      "community_biolab_incubator": 0.04,
+      "biotech_startup": 0.03
+    },
+    "phd_student": {
+      "R1_university": 0.56,
+      "R2_regional_university": 0.16,
+      "medical_center": 0.20,
+      "government_national_lab": 0.05,
+      "nonprofit_institute": 0.03
+    },
+    "postdoc": {
+      "R1_university": 0.48,
+      "R2_regional_university": 0.10,
+      "medical_center": 0.24,
+      "government_national_lab": 0.09,
+      "public_health_agency": 0.04,
+      "nonprofit_institute": 0.05
+    },
+    "lab_tech_manager": {
+      "R1_university": 0.20,
+      "R2_regional_university": 0.08,
+      "medical_center": 0.14,
+      "biotech_startup": 0.18,
+      "pharma_cro": 0.14,
+      "diagnostics_clinical_lab": 0.12,
+      "agtech_food_env_testing_lab": 0.10,
+      "community_biolab_incubator": 0.04
+    },
+    "staff_scientist": {
+      "R1_university": 0.18,
+      "R2_regional_university": 0.06,
+      "medical_center": 0.14,
+      "government_national_lab": 0.14,
+      "public_health_agency": 0.06,
+      "nonprofit_institute": 0.09,
+      "biotech_startup": 0.15,
+      "pharma_cro": 0.10,
+      "diagnostics_clinical_lab": 0.04,
+      "agtech_food_env_testing_lab": 0.04
+    },
+    "pi_faculty": {
+      "R1_university": 0.42,
+      "R2_regional_university": 0.18,
+      "medical_center": 0.20,
+      "teaching_college": 0.14,
+      "nonprofit_institute": 0.06
+    },
+    "core_facility_lead": {
+      "R1_university": 0.34,
+      "R2_regional_university": 0.08,
+      "medical_center": 0.22,
+      "government_national_lab": 0.10,
+      "pharma_cro": 0.12,
+      "diagnostics_clinical_lab": 0.08,
+      "biotech_startup": 0.06
+    },
+    "industry_biotech_researcher": {
+      "biotech_startup": 0.34,
+      "pharma_cro": 0.30,
+      "diagnostics_clinical_lab": 0.14,
+      "agtech_food_env_testing_lab": 0.14,
+      "community_biolab_incubator": 0.08
+    },
+    "statistician_data_analyst": {
+      "consulting_biostats_analytics_firm": 0.22,
+      "pharma_cro": 0.18,
+      "medical_center": 0.16,
+      "R1_university": 0.14,
+      "R2_regional_university": 0.06,
+      "public_health_agency": 0.10,
+      "biotech_startup": 0.08,
+      "agtech_food_env_testing_lab": 0.06
+    }
+  },
+  "workflow_prevalence_by_discipline": {
+    "molecular_cell_biology": {
+      "protocols": 0.92,
+      "bench_timers_execution": 0.85,
+      "notebook_run_capture": 0.90,
+      "sign_and_lock_certificates": 0.45,
+      "analyzer_literature": 0.65,
+      "quantify_stats_plotting": 0.78,
+      "diagnostics_troubleshooting": 0.72,
+      "justin_ai": 0.55
+    },
+    "biochemistry_enzymology": {
+      "protocols": 0.90,
+      "bench_timers_execution": 0.82,
+      "notebook_run_capture": 0.88,
+      "sign_and_lock_certificates": 0.52,
+      "analyzer_literature": 0.60,
+      "quantify_stats_plotting": 0.85,
+      "diagnostics_troubleshooting": 0.76,
+      "justin_ai": 0.50
+    },
+    "microbiology_virology": {
+      "protocols": 0.94,
+      "bench_timers_execution": 0.88,
+      "notebook_run_capture": 0.89,
+      "sign_and_lock_certificates": 0.55,
+      "analyzer_literature": 0.58,
+      "quantify_stats_plotting": 0.70,
+      "diagnostics_troubleshooting": 0.79,
+      "justin_ai": 0.48
+    },
+    "immunology_assays": {
+      "protocols": 0.89,
+      "bench_timers_execution": 0.84,
+      "notebook_run_capture": 0.91,
+      "sign_and_lock_certificates": 0.62,
+      "analyzer_literature": 0.64,
+      "quantify_stats_plotting": 0.86,
+      "diagnostics_troubleshooting": 0.74,
+      "justin_ai": 0.50
+    },
+    "bioinformatics_genomics": {
+      "protocols": 0.55,
+      "bench_timers_execution": 0.25,
+      "notebook_run_capture": 0.75,
+      "sign_and_lock_certificates": 0.60,
+      "analyzer_literature": 0.82,
+      "quantify_stats_plotting": 0.88,
+      "diagnostics_troubleshooting": 0.50,
+      "justin_ai": 0.68
+    },
+    "biostatistics_data_analysis": {
+      "protocols": 0.35,
+      "bench_timers_execution": 0.15,
+      "notebook_run_capture": 0.62,
+      "sign_and_lock_certificates": 0.58,
+      "analyzer_literature": 0.76,
+      "quantify_stats_plotting": 0.96,
+      "diagnostics_troubleshooting": 0.38,
+      "justin_ai": 0.62
+    },
+    "translational_clinical_research": {
+      "protocols": 0.84,
+      "bench_timers_execution": 0.65,
+      "notebook_run_capture": 0.92,
+      "sign_and_lock_certificates": 0.85,
+      "analyzer_literature": 0.74,
+      "quantify_stats_plotting": 0.82,
+      "diagnostics_troubleshooting": 0.62,
+      "justin_ai": 0.42
+    },
+    "synthetic_biology_bioprocessing": {
+      "protocols": 0.91,
+      "bench_timers_execution": 0.86,
+      "notebook_run_capture": 0.93,
+      "sign_and_lock_certificates": 0.70,
+      "analyzer_literature": 0.57,
+      "quantify_stats_plotting": 0.80,
+      "diagnostics_troubleshooting": 0.81,
+      "justin_ai": 0.56
+    }
+  }
+}

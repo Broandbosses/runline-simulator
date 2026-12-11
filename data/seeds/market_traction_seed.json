@@ -1,0 +1,61 @@
+{
+  "source": "empirical_market_research_v2",
+  "notes": "Real-world Day-1 launch awareness, channel intent, mid-project lock-in, academic seasonality, 4-9 month procurement lag, D1/D7/D30 retention curve, and SaaS PLG funnel benchmarks.",
+  "seasonality_multipliers": {
+    "fall_chaos": {"label": "Fall Semester Peak (Aug-Dec)", "lab_switch_mult": 0.72, "mid_project_lock_rate": 0.72},
+    "spring_pilot": {"label": "Spring Semester Pilot Window (Jan-May)", "lab_switch_mult": 1.00, "mid_project_lock_rate": 0.62},
+    "summer_golive": {"label": "Summer Migration Sweet Spot (May-Aug)", "lab_switch_mult": 1.32, "mid_project_lock_rate": 0.44}
+  },
+  "profiles": {
+    "realistic_day1_launch": {
+      "label": "Realistic Day-1 Real-World Launch (cold start + Show HN/Reddit spike + early organic)",
+      "starting_unaided_awareness_pct": 0.5,
+      "wave_reach_gain_pct_per_round": 1.2,
+      "aware_to_visit_rate": 0.24,
+      "visitor_to_signup_multiplier": 0.085,
+      "login_wall_penalty": 0.68,
+      "base_activation_rate": 0.36,
+      "activated_trial_to_paid_rate": 0.12,
+      "unactivated_trial_to_paid_rate": 0.02,
+      "d1_retention_base_pct": 24.0,
+      "d7_retention_base_pct": 12.0,
+      "d30_retention_base_pct": 5.5,
+      "base_monthly_churn_pct": 4.2,
+      "academic_k_factor": 0.22,
+      "industry_k_factor_blocked": 0.04,
+      "industry_k_factor_unblocked": 0.24,
+      "institutional_procurement_lag_months": [4, 9],
+      "channel_mix": {
+        "show_hn_and_tech_social": {"traffic_share": 0.38, "intent_quality": 0.45, "churn_mult": 2.3},
+        "reddit_and_scientific_forums": {"traffic_share": 0.30, "intent_quality": 0.78, "churn_mult": 1.2},
+        "organic_search_prism_eln_alternatives": {"traffic_share": 0.22, "intent_quality": 1.15, "churn_mult": 0.85},
+        "word_of_mouth_lab_referral": {"traffic_share": 0.10, "intent_quality": 1.35, "churn_mult": 0.70}
+      }
+    },
+    "steady_organic_plg": {
+      "label": "Quarter-2 Steady-State Organic & Search PLG (post-launch spike normalized)",
+      "starting_unaided_awareness_pct": 2.4,
+      "wave_reach_gain_pct_per_round": 1.8,
+      "aware_to_visit_rate": 0.28,
+      "visitor_to_signup_multiplier": 0.11,
+      "login_wall_penalty": 0.82,
+      "base_activation_rate": 0.41,
+      "activated_trial_to_paid_rate": 0.14,
+      "unactivated_trial_to_paid_rate": 0.025,
+      "d1_retention_base_pct": 28.0,
+      "d7_retention_base_pct": 14.5,
+      "d30_retention_base_pct": 7.2,
+      "base_monthly_churn_pct": 3.8,
+      "academic_k_factor": 0.26,
+      "industry_k_factor_blocked": 0.05,
+      "industry_k_factor_unblocked": 0.28,
+      "institutional_procurement_lag_months": [4, 9],
+      "channel_mix": {
+        "show_hn_and_tech_social": {"traffic_share": 0.12, "intent_quality": 0.55, "churn_mult": 2.0},
+        "reddit_and_scientific_forums": {"traffic_share": 0.26, "intent_quality": 0.85, "churn_mult": 1.1},
+        "organic_search_prism_eln_alternatives": {"traffic_share": 0.40, "intent_quality": 1.20, "churn_mult": 0.85},
+        "word_of_mouth_lab_referral": {"traffic_share": 0.22, "intent_quality": 1.40, "churn_mult": 0.70}
+      }
+    }
+  }
+}
